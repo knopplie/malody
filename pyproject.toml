@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "malody"
+version = "0.1.1"
+description = "Unofficial Python wrapper for Malody game API"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "dreadydrier", email = "dreadydrier@example.com"}
+]
+keywords = ["malody", "api", "game", "rhythm"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+requires-python = ">=3.7"
+dependencies = [
+    "requests>=2.25.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/dreadydrier/malody"
+"Bug Tracker" = "https://github.com/dreadydrier/malody/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["malody*"]
